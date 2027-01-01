@@ -1,0 +1,87 @@
+@use '../abstracts/variables' as *;
+@use 'sass:map';
+
+#page-news {
+    #content {
+        #broken-circle {
+            top: 25%;
+            right: 0;
+            transform: scaleX(-1);
+        }
+        #pink-ribbon {
+            top: 50%;
+            height: 175px;
+            width: 100%;
+        }
+        #circle-set {
+            bottom: 10%;
+            left: 20px;
+        }
+
+        .news {
+            display: flex;
+            flex-direction: column;   
+            row-gap: 2rem;
+
+            &__paragraphs {
+                display: flex;
+                flex-direction: column;
+                row-gap: 1rem;
+            }
+
+            &__image {
+                img {
+                    max-height: 300px;
+                    width: 100%;
+                    object-fit: cover;
+                }
+                p {
+                    margin-top: .5rem;
+                    color: map.get($colors, arc-base-dark);
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (min-width: 900px) { 
+    #page-news {
+        #content {
+            .news {
+
+                &--odd {
+                    .news__text {
+                        order: 2;
+                    }
+
+                    .news__image {
+                        order: 1;
+                    }
+                }
+
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+                position: relative;
+                align-items: start;
+
+                &__text {
+                    min-width: 0;
+                }
+
+                &__image {
+                    img {
+                        max-height: 400px;
+                        width: 100%;
+                        object-fit: cover;
+                    }
+
+                    position: sticky;
+                    top: 120px;
+                    width: 100%;
+                    align-self: start;
+                }
+            }
+        }
+    }
+}

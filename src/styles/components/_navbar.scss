@@ -3,14 +3,13 @@
 
 nav {
     background-color: map-get($colors, arc-base );
-    padding: 20px;
     box-shadow: 0 4px 4px rgba(#000000, .5);
     position: fixed;
     z-index: 99;
     width: 100%;
-    height: 90px;
-
+    
     #wrapper {
+        padding: 20px;
         max-width: 1440px;
         height: 100%;
         margin: auto;

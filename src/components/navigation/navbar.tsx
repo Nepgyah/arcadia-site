@@ -5,6 +5,7 @@ import { Hamburger } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import LatestNews from "./latestNews";
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false)
@@ -16,6 +17,10 @@ export default function Navbar() {
     }
     return (
         <nav>
+            <LatestNews
+                headline="Check out our newest partnership!"
+                link="/news/random-play-partnership"
+            />
             <div id="wrapper">
                 <div className="mobile-only"></div>
                 <div id="logo">

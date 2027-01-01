@@ -21,6 +21,17 @@ html {
     body {
         position: relative;
 
+        #latest-news {
+            text-align: center;
+            background-color: map.get($colors, arc-base-dark);
+            color: map.get($colors, txt-light);
+            a {
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+
         main {
             position: relative;
             z-index: 1;
