@@ -1,11 +1,13 @@
 import '@/styles/pages/_home.scss';
-import { Accordion, Button, Card } from '@chakra-ui/react';
+import NextLink from 'next/link'
+import { Accordion, Button, Card, Image, Text } from '@chakra-ui/react';
 import HeroSlider from '../components/pages/home/heroSlider';
 import FadeIn from '@/components/animation/fadeIn';
 import IconFeature from '@/components/iconFeature';
 import { Blocks, Book, Building2, Cpu, Earth, Gamepad2, Heart, Layers, LayoutTemplate, Link, Map, Mic2, Music, Sprout, TestTube, Ticket, Tv, Users, UsersRound, Webhook } from 'lucide-react';
 import HomeCaseStudy from '@/components/pages/home/caseStudy';
 import { Tooltip } from '@/components/ui/tooltip';
+import { news, NewsArticle } from '@/data/news';
 
 export default function Page() {
   return (
@@ -361,7 +363,6 @@ export default function Page() {
       <div className='bg-gradient-one'>
         <HomeCaseStudy />
         
-        {/* CTA */}
         <section id='cta'>
           <img id='cta-circle-set' src="/assets/circle-set.png" className='element' alt="" />
           <img id='cta-sunset' className='element desktop-only' src="/pages/home/sunset.png" alt="" />
@@ -492,23 +493,6 @@ export default function Page() {
         </div>
       </section>
 
-      {/* <section id='cc-highlight'>
-          <div className='wrapper'>
-            <FadeIn direction='right'>
-              <img src="/pages/home/robin-splash.png" />
-            </FadeIn>
-            <div>
-              <div className='text text--white'>
-                <p className='mini-title'>Featured Content Creator</p>
-                <h2>The Virtuoso of Penacony Steps onto the <span className='clr-arc-highlight'>Arcadian Stage</span></h2>
-                <p>Known for her breathtaking performances that inspire harmony across worlds, Robin now streams exclusive concerts and creative sessions on Todokeru, connecting with fans through the universal language of music.</p>
-                <p>Her arrival marks a new chapter in Arcadia’s creator ecosystem: where passion, art, and fandom intertwine to build something extraordinary.</p>
-              </div>
-            </div>
-          </div>
-        </section> */}
-
-      {/* FAQ */}
 
       <section id='faq' className='bg-arc-base-dark'>
         <div className='wrapper'>
@@ -534,6 +518,33 @@ export default function Page() {
                 }
               </Accordion.Root>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id='news' className='bg-arc-base-dark'>
+        <div className='wrapper'>
+          <div className='text text--white text--half'>
+              <p className='mini-title'>Latest</p>
+              <h2>The Latest In The Arcadia Universe</h2>
+          </div>
+          <div className='layout'>
+            {
+              news.slice(0, 3).map((article: NewsArticle, idx: number) => (
+                <a key={idx} href={`/news/${article.slug}`}>
+                  <Card.Root maxW="md" overflow="hidden" className='shadow'>
+                    <Image
+                      height={250}
+                      src={`/news/${article.slug}/${article.images[0].src}`}
+                      alt={article.images[0].caption}
+                    />
+                    <Card.Body gap="2">
+                      <h4>{article.title}</h4>
+                    </Card.Body>
+                  </Card.Root>
+                </a>
+              ))
+            }
           </div>
         </div>
       </section>
