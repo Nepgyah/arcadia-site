@@ -12,9 +12,31 @@ export interface NewsImage {
 }
 export const news: NewsArticle[] = [
     {
+        slug: "thank-you-2026",
+        title: "Thank You for 2026: A Message from the Arcadia Team",
+        date: "2026-12-31",
+        images: [
+            {
+                src: "thank-you.jpg",
+                caption: "Thanks from the D2X Kivotos Division"
+            },
+            {
+                src: "astral-thanks.webp",
+                caption: "Thanks from the D2X AE Division"
+            },
+        ],
+        paragraphs: [
+            "To all the Arcadia users and visitors, this is Miporin, the main developer behind the D2X and Arcadia solutions. If you have come across this message exploring the websites and projects I have been working on, I want to give you a true heartfelt thank you.",
+            "Though this is a personal project, I have truly enjoyed the all the the time i have spent designing, planning and implementing for D2X and Arcadia. This year this mega project was able to hit its first major milestones of a proper official deployment, something I didn't achieve before on my own. To be able to have a real, tangile online url and to not only visit them myself but also share with friends and family was one of the most gratifying things i've felt since starting my developer career",
+            "Since you actually came across this message, I will keep it short with one final message. In todays world, especially with this encroachment of AI, I fully intent to build Arcadia with a sense of pride. Not only as a solo developer, but as a human being.",
+            "Building this project so far helped me realized why I decided to dive into this industry. I wanted to build things and I wanted to bring concepts to reality, and though there is the struggle of figuring out solutions to reach those goals, thats what makes it fun. The gratification of thinking of a solution, implementing it, failing and fixing until it works. That is one of the greatest feelings in the world. And as I build Arcadia, I hope it not only becomes a super duper coding masterpiece but a beacon of human passion in a world where prompts can take all that passion away with a single click.",
+            "So I want to say: thanks for coming along this year and I hope to see you around as I slowly but surely build the ultimate Otaku sanctuary!"
+        ]
+    },
+    {
         slug: "random-play-partnership",
         title: "Arcadia Announces Strategic Partnership with Random Play",
-        date: "2026-12-23",
+        date: "2026-12-05",
         images: [
             {
                 src: "managers.webp",
@@ -52,7 +74,7 @@ export const news: NewsArticle[] = [
     {
         slug: "endfield-partnership",
         title: "Arcadia Announces Strategic Infrastructure Partnership with Endfield Industries",
-        date: "2026-10-17",
+        date: "2026-5-17",
         images: [
             {
                 src: "thumbs-up.webp",

@@ -539,6 +539,7 @@ export default function Page() {
                       alt={article.images[0].caption}
                     />
                     <Card.Body gap="2">
+                      <p>{article.date}</p>
                       <h4>{article.title}</h4>
                     </Card.Body>
                   </Card.Root>
