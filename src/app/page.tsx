@@ -189,9 +189,9 @@ export default function Page() {
                 </FadeIn>
               </div>
               <div className='center-v'>
-                <div className='text clr-txt-light'>
+                <div className='text text--white'>
                   <p className='mini-title'>Arcadia Partners</p>
-                  <h2 className='clr-txt-light'>Industry Leaders <span className='clr-arc-highlight'>Collab</span> With Arcadia</h2>
+                  <h2>Industry Leaders <span className='clr-arc-highlight'>Collab</span> With Arcadia</h2>
                   <p>Anime Studios, Game Developers, and more collaborate with Arcadia to build something special. </p>
                   <p><b>Names used here are purely fictional for Arcadia/D2X world building. These companies do not sponsor or endorse Arcadia.</b></p>
                 </div>
