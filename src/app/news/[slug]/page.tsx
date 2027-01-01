@@ -58,6 +58,7 @@ export default async function Page({ params }: Props) {
                                         src={`/news/${article.slug}/${firstSection.image.src}`}
                                         alt={firstSection.image.caption ?? ""}
                                     />
+                                    <p>{firstSection.image.caption}</p>
                                 </div>
                             )}
                         </div>
@@ -82,6 +83,7 @@ export default async function Page({ params }: Props) {
                                         src={`/news/${article.slug}/${section.image.src}`}
                                         alt={section.image.caption ?? ""}
                                     />
+                                    <p>{section.image.caption}</p>
                                 </div>
                             )}
                         </div>

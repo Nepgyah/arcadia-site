@@ -14,7 +14,7 @@ export const news: NewsArticle[] = [
     {
         slug: "random-play-partnership",
         title: "Arcadia Announces Strategic Partnership with Random Play",
-        date: "2027-01-01",
+        date: "2026-12-23",
         images: [
             {
                 src: "managers.webp",
@@ -47,6 +47,72 @@ export const news: NewsArticle[] = [
             "As for whether this partnership will finally help users clear their anime backlogs, neither Arcadia nor Random Play was willing to make such an ambitious promise.",
 
             "Belle, however, has already submitted another recommendation list."
+        ]
+    },
+    {
+        slug: "endfield-partnership",
+        title: "Arcadia Announces Strategic Infrastructure Partnership with Endfield Industries",
+        date: "2026-10-17",
+        images: [
+            {
+                src: "thumbs-up.webp",
+                caption: "The Endministrator's comments on the partnership"
+            },
+            {
+                src: "dijiang.webp",
+                caption: "Endfield Industries showcases its infrastructure with its orbit bound HQ: OMV Dijiang"
+            },
+            {
+                src: "perlica.png",
+                caption: "Perlica: Endfield industries' top administrator"
+            }
+        ],
+        paragraphs: [
+            "Arcadia is proud to announce a strategic partnership with Endfield Industries, the pioneering industrial organization operating across Talos-II. This collaboration marks an exciting milestone in Arcadia's continued development, bringing together our expanding digital ecosystem and Endfield Industries' expertise in large-scale engineering, automation, and resource management.",
+
+            "As Arcadia continues to grow, so do the demands placed on its infrastructure. From supporting Miru's anime-focused services to preparing for future additions to the Arcadia ecosystem, maintaining reliable and scalable systems has become an increasingly important priority. Fortunately, our new partners have considerable experience building infrastructure in environments significantly more hostile than a production server.",
+
+            "\"Endfield Industries has always focused on establishing reliable systems capable of supporting long-term development,\" commented Perlica. \"Arcadia presents an interesting opportunity to apply those principles to digital infrastructure. Although I must admit, their current resource management procedures leave considerable room for improvement.\"",
+
+            "Under the agreement, Endfield Industries will provide technical consultation, infrastructure planning, and operational support to help Arcadia establish a stronger foundation for future expansion. Drawing upon its experience developing industrial networks across Talos-II, the organization will assist in improving resource allocation, system reliability, and long-term scalability.",
+
+            "Central to the collaboration is Endfield Industries' expertise with the Automated Industry Complex, commonly known as the AIC. While originally designed to automate industrial production and resource processing, its underlying principles of efficiency, interconnected systems, and continuous operation have inspired several proposals for Arcadia's infrastructure architecture.",
+
+            "\"The concept is relatively straightforward,\" explained an Endfield engineering representative. \"We identify the necessary resources, establish an automated production chain, and optimize the system until it operates at maximum efficiency. The fact that Arcadia's infrastructure is primarily digital should not present a significant obstacle.\"",
+
+            "Early discussions reportedly included the possibility of adapting AIC-style automation to Arcadia's deployment pipelines, infrastructure monitoring, and service management. The proposal was received enthusiastically until Endfield engineers began requesting permission to install conveyor belts between the development team's workstations.",
+
+            "\"We appreciate their enthusiasm,\" an Arcadia developer commented. \"But I'm not entirely convinced we need an industrial logistics network to deploy a Next.js application.\"",
+
+            "Perlica has reportedly taken a particular interest in the initiative, emphasizing the importance of establishing dependable operational systems before pursuing large-scale expansion. Her preliminary assessment identified several opportunities for improvement, including better resource distribution, more efficient infrastructure management, and a concerning lack of standardized industrial safety procedures in Arcadia's server rooms.",
+
+            "\"Before expanding operations, we need to ensure the existing infrastructure can support the additional demand,\" Perlica stated. \"I've also requested clarification on why their primary emergency recovery procedure is labeled 'turn it off and on again.'\"",
+
+            "The Endministrator has also been consulted regarding the partnership's long-term infrastructure strategy. According to internal reports, the initial review consisted of examining Arcadia's architecture, requesting additional construction materials, and proposing an automated production facility capable of manufacturing replacement servers around the clock.",
+
+            "When asked to comment on the proposal, the Endministrator reportedly responded, \"We can optimize this.\" No further explanation was provided, although several new construction blueprints appeared shortly afterward.",
+
+            "One particularly ambitious proposal involved utilizing Originium-based energy infrastructure to support Arcadia's growing computational requirements. Although the concept was praised for its potential efficiency, Arcadia's engineering team has politely requested that all experimental power sources remain on Talos-II until further notice.",
+
+            "\"Our current hosting provider seems to be doing fine,\" an Arcadia representative clarified. \"We'd prefer not to introduce an entirely new category of industrial hazard just to improve server uptime.\"",
+
+            "Beyond infrastructure development, the partnership will explore opportunities to improve automation, operational resilience, and resource management across Arcadia's services. Endfield Industries' experience maintaining interconnected industrial systems provides a valuable perspective on the challenges of operating a growing digital platform.",
+
+            "Miru is expected to be among the services benefiting from these improvements, with enhanced infrastructure supporting future development, platform stability, and the continued expansion of its anime-focused experience.",
+
+            "\"So, if I understand correctly, the objective is to deliver entertainment content to users as efficiently as possible,\" an Endfield engineer remarked. \"In that case, we should begin by establishing additional logistics routes.\" The Arcadia team has since clarified that a content delivery network does not require physical transportation infrastructure.",
+
+            "The collaboration has already produced several promising infrastructure proposals. However, Arcadia has declined an early recommendation to establish a dedicated mining outpost in Valley IV, citing concerns that acquiring raw materials from another planet may introduce unnecessary complexity into its existing hosting arrangements.",
+
+            "\"It's a perfectly reasonable proposal,\" an Endfield representative reportedly insisted. \"We already have the necessary equipment. We simply need approval to begin extraction.\"",
+
+            "Despite occasional differences in engineering philosophy, both organizations remain committed to building reliable systems capable of supporting ambitious long-term goals. By combining Arcadia's digital vision with Endfield Industries' industrial expertise, the partnership aims to establish an infrastructure foundation prepared for the challenges of tomorrow.",
+
+            "Arcadia looks forward to working alongside Endfield Industries as we continue expanding our ecosystem, improving our services, and exploring new opportunities for technological innovation.",
+
+            "Finally, we would like to reassure our users that Arcadia's services will remain accessible without requiring Originium, industrial machinery, or authorization from the Endministrator.",
+
+            "The conveyor belts, however, are still under consideration."
         ]
     }
 ]
