@@ -3,6 +3,21 @@
 
 #page-news {
     #content {
+        #broken-circle {
+            top: 25%;
+            right: 0;
+            transform: scaleX(-1);
+        }
+        #pink-ribbon {
+            top: 50%;
+            height: 175px;
+            width: 100%;
+        }
+        #circle-set {
+            bottom: 10%;
+            left: 20px;
+        }
+
         .news {
             display: flex;
             flex-direction: column;   

@@ -37,6 +37,9 @@ export default async function Page({ params }: Props) {
     return (
         <div id="page-news">
             <section id="content">
+                <img id='broken-circle' className='element' src="/assets/broken-circle.svg" alt="" />
+                <img id='pink-ribbon' className='element' src="/assets/pink-ribbon.png" alt="" />
+                <img id='circle-set' src="/assets/circle-set.png" className='element' alt="" />
                 <div className="wrapper">
                     {firstSection && (
                         <div className="news news--even">
